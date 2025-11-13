@@ -1,0 +1,14 @@
+/* ===== Reset and Global ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden;
+}

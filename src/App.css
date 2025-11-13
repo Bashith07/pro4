@@ -1,0 +1,128 @@
+/* ===== Global Layout ===== */
+.App {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  scroll-behavior: smooth;
+  background: #0a0a0a;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #ff0033, #000000);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li:hover {
+  color: #00ccff;
+}
+
+/* ===== Section Styling ===== */
+.section {
+  min-height: 100vh;
+  padding: 100px 60px;
+  text-align: center;
+}
+
+.home {
+  background: url("https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1950&q=80")
+    no-repeat center/cover;
+}
+
+.wonders {
+  background: linear-gradient(180deg, #111, #222);
+}
+
+.sports {
+  background: linear-gradient(180deg, #1a1a1a, #333);
+}
+
+.contact {
+  background: linear-gradient(180deg, #111, #000);
+}
+
+/* ===== Wonders List ===== */
+.wonder-list {
+  list-style: none;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  padding: 0;
+}
+
+.wonder-list li {
+  margin: 10px 0;
+  transition: transform 0.3s;
+}
+
+.wonder-list li:hover {
+  transform: scale(1.1);
+  color: #00ccff;
+}
+
+/* ===== Sports News ===== */
+.news {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.news-item {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  transition: 0.3s;
+}
+
+.news-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-5px);
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #000;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  border-top: 1px solid #222;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .news {
+    flex-direction: column;
+    align-items: center;
+  }
+}
